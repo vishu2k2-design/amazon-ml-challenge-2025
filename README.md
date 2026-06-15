@@ -77,10 +77,10 @@ python predict.py --input sample.csv
 
 ## 📜 Author
 
-**Arnav Sharma**  
+**Ishu Vishwakarma**  
 📍 B.Tech ECE | HBTU Kanpur  
-🔗 [LinkedIn](https://linkedin.com/in/arnav-sharma07)  
-💻 [GitHub](https://github.com/Sharmaarn01)  
+🔗 [LinkedIn](https://www.linkedin.com/in/1shu/)  
+💻 [GitHub](https://github.com/vishu2k2-design)  
 
 ---
 
